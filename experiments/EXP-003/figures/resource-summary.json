@@ -1,0 +1,48 @@
+{
+  "source": "resource-samples.json",
+  "seed": 165003,
+  "samples_per_engine": 3,
+  "metrics": {
+    "system_cpu_pct": {
+      "js_mean": 64.75333333333333,
+      "native_mean": 30.813333333333333,
+      "reduction_pct": 52.41429012663441
+    },
+    "worker_cpu_pct": {
+      "js_mean": 338.73333333333335,
+      "native_mean": 153.23333333333332,
+      "reduction_pct": 54.76284196024406
+    },
+    "memory_gb": {
+      "js_mean": 13.75,
+      "native_mean": 12.93,
+      "reduction_pct": 5.963636363636371
+    },
+    "compressed_gb": {
+      "js_mean": 5.29,
+      "native_mean": 3.626666666666667,
+      "reduction_pct": 31.442974165091364
+    },
+    "swap_gb": {
+      "js_mean": 1.7966666666666666,
+      "native_mean": 1.79,
+      "reduction_pct": 0.37105751391465214
+    }
+  },
+  "worker_memory_mb_range": {
+    "js": [
+      320,
+      400
+    ],
+    "native": [
+      4.6,
+      6.5
+    ]
+  },
+  "limitations": [
+    "Only the first paired training runs were sampled.",
+    "Samples are not continuous or time-weighted measurements.",
+    "System metrics include other running applications.",
+    "Per-worker memory ranges are approximate observations."
+  ]
+}

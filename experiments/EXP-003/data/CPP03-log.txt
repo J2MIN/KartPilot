@@ -1,0 +1,472 @@
+started from import-9d56ff87a621f50f54df139f.pt: 91422720 decisions, best race 97.13600158691406 s
+map=village_R01 track=village_R01-track.1s lapLength=3711 m envs=192 obsDim=82 device=mps engine=native decision=32 ms race=个人 · 国服 · 标准 actions=96 heads=[4, 3, 2, 2, 2] threads=5 inferenceThreads=2 pipeline=2 remoteWorkers=0
+round    1 decisions=  0.05M fps= 43200 speed=130.3 km/h episode=  177 m fell=0.00 stalled=0.11 entropy=1.89 kl=0.0091 | sim=2% update=58%
+round    2 decisions=  0.10M fps= 55182 speed=177.1 km/h episode=  554 m fell=0.00 stalled=0.09 entropy=1.96 kl=0.0080 | sim=2% update=58%
+round    3 decisions=  0.15M fps= 54554 speed=209.9 km/h episode= 1114 m fell=0.00 stalled=0.00 entropy=2.01 kl=0.0067 | sim=2% update=58%
+round    4 decisions=  0.20M fps= 54538 speed=243.3 km/h episode= 2159 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0068 | sim=2% update=58%
+round    5 decisions=  0.25M fps= 54899 speed=230.9 km/h episode= 1330 m fell=0.00 stalled=0.09 entropy=1.94 kl=0.0079 | sim=2% update=58%
+round    6 decisions=  0.29M fps= 54840 speed=228.9 km/h episode= 1319 m fell=0.00 stalled=0.06 entropy=1.94 kl=0.0083 | sim=2% update=58%
+round    7 decisions=  0.34M fps= 52991 speed=237.8 km/h episode= 1764 m fell=0.00 stalled=0.00 entropy=2.01 kl=0.0077 | sim=2% update=56%
+round    8 decisions=  0.39M fps= 54810 speed=242.5 km/h episode= 2153 m fell=0.00 stalled=0.00 entropy=2.01 kl=0.0060 | sim=2% update=58%
+round    9 decisions=  0.44M fps= 54821 speed=235.9 km/h episode= 1488 m fell=0.00 stalled=0.00 entropy=1.97 kl=0.0057 | sim=2% update=58%
+round   10 decisions=  0.49M fps= 55073 speed=235.7 km/h episode= 1725 m fell=0.00 stalled=0.00 entropy=2.03 kl=0.0074 | sim=2% update=58%
+round   11 decisions=  0.54M fps= 55208 speed=241.5 km/h episode= 1938 m fell=0.00 stalled=0.00 entropy=1.99 kl=0.0071 | sim=2% update=58%
+round   12 decisions=  0.59M fps= 52742 speed=253.7 km/h episode= 3093 m fell=0.00 stalled=0.00 entropy=1.98 kl=0.0072 | sim=2% update=60%
+round   13 decisions=  0.64M fps= 54528 speed=267.0 km/h episode= 5960 m fell=0.00 stalled=0.02 entropy=2.00 kl=0.0068 | sim=2% update=58%
+round   14 decisions=  0.69M fps= 54782 speed=247.2 km/h episode= 2254 m fell=0.00 stalled=0.00 entropy=2.02 kl=0.0072 | sim=2% update=58%
+round   15 decisions=  0.74M fps= 54789 speed=241.7 km/h episode= 1711 m fell=0.00 stalled=0.00 entropy=1.99 kl=0.0074 | sim=3% update=58%
+round   16 decisions=  0.79M fps= 54327 speed=261.8 km/h episode= 4201 m fell=0.00 stalled=0.00 entropy=2.02 kl=0.0071 | sim=2% update=58%
+round   17 decisions=  0.84M fps= 54775 speed=257.5 km/h episode= 3228 m fell=0.00 stalled=0.03 entropy=1.95 kl=0.0064 | sim=3% update=58%
+round   18 decisions=  0.88M fps= 52652 speed=253.1 km/h episode= 3129 m fell=0.00 stalled=0.00 entropy=1.99 kl=0.0070 | sim=3% update=56%
+round   19 decisions=  0.93M fps= 54955 speed=230.8 km/h episode= 1457 m fell=0.00 stalled=0.00 entropy=2.02 kl=0.0077 | sim=2% update=58%
+EVAL round=20 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-20.ksv (97.632 s)
+RESULT ghost outcome: finished
+round   20 decisions=  0.98M fps= 54314 speed=254.3 km/h episode= 3201 m fell=0.00 stalled=0.02 entropy=2.02 kl=0.0067 | sim=3% update=58%
+EVOLUTION saved 00020-97.632s.ksv (97.632 s)
+RACE round=20 hours=0.01 finished 97.63 s (7422 m) boosters=29 mini_boosts=12 exceeds=13 drifting=66% collisions=2 end_nitro=2 end_gauge=0.378 last_charge_remaining_m=40.468 last_use_remaining_m=170.912 final_500_s=6.752 boost_pct=85.2 dual_pct=57.6 wall_kmh=89 slow_s=0.00 path_ratio=0.9635 start_s=3.74 start_boost=1 drifts=77 drift_s=0.837 full_s=40.58 cut_s=5.82 top_kmh=311 avg_kmh=263.7 | best=97.63200378417969
+round   21 decisions=  1.03M fps= 50664 speed=251.5 km/h episode= 2783 m fell=0.00 stalled=0.00 entropy=1.98 kl=0.0069 | sim=2% update=59%
+round   22 decisions=  1.08M fps= 54397 speed=259.7 km/h episode= 3812 m fell=0.00 stalled=0.04 entropy=2.00 kl=0.0079 | sim=2% update=58%
+round   23 decisions=  1.13M fps= 54632 speed=229.3 km/h episode= 1479 m fell=0.00 stalled=0.00 entropy=2.01 kl=0.0074 | sim=2% update=58%
+round   24 decisions=  1.18M fps= 54631 speed=257.6 km/h episode= 3347 m fell=0.00 stalled=0.00 entropy=2.01 kl=0.0074 | sim=3% update=58%
+round   25 decisions=  1.23M fps= 54242 speed=256.0 km/h episode= 3350 m fell=0.00 stalled=0.00 entropy=2.00 kl=0.0075 | sim=2% update=58%
+round   26 decisions=  1.28M fps= 55046 speed=242.7 km/h episode= 1969 m fell=0.00 stalled=0.00 entropy=2.03 kl=0.0068 | sim=3% update=58%
+round   27 decisions=  1.33M fps= 52709 speed=243.1 km/h episode= 2121 m fell=0.00 stalled=0.05 entropy=2.01 kl=0.0071 | sim=2% update=56%
+round   28 decisions=  1.38M fps= 54670 speed=258.2 km/h episode= 3584 m fell=0.00 stalled=0.02 entropy=2.02 kl=0.0080 | sim=3% update=58%
+round   29 decisions=  1.43M fps= 54706 speed=257.3 km/h episode= 3545 m fell=0.00 stalled=0.00 entropy=2.00 kl=0.0081 | sim=2% update=57%
+round   30 decisions=  1.47M fps= 54428 speed=256.0 km/h episode= 3240 m fell=0.00 stalled=0.00 entropy=2.03 kl=0.0077 | sim=2% update=58%
+round   31 decisions=  1.52M fps= 55142 speed=253.2 km/h episode= 2914 m fell=0.00 stalled=0.06 entropy=2.01 kl=0.0076 | sim=3% update=57%
+round   32 decisions=  1.57M fps= 52590 speed=257.4 km/h episode= 3563 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0071 | sim=2% update=59%
+round   33 decisions=  1.62M fps= 54593 speed=252.3 km/h episode= 2720 m fell=0.00 stalled=0.03 entropy=2.00 kl=0.0071 | sim=3% update=58%
+round   34 decisions=  1.67M fps= 54661 speed=252.8 km/h episode= 2940 m fell=0.00 stalled=0.00 entropy=2.02 kl=0.0075 | sim=3% update=58%
+round   35 decisions=  1.72M fps= 54347 speed=249.8 km/h episode= 2525 m fell=0.00 stalled=0.06 entropy=2.05 kl=0.0076 | sim=2% update=58%
+round   36 decisions=  1.77M fps= 54211 speed=256.5 km/h episode= 3378 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0076 | sim=3% update=58%
+round   37 decisions=  1.82M fps= 55251 speed=253.4 km/h episode= 2922 m fell=0.00 stalled=0.00 entropy=2.03 kl=0.0076 | sim=3% update=58%
+round   38 decisions=  1.87M fps= 52675 speed=255.1 km/h episode= 3188 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0070 | sim=3% update=56%
+round   39 decisions=  1.92M fps= 54618 speed=251.3 km/h episode= 3107 m fell=0.00 stalled=0.00 entropy=2.03 kl=0.0074 | sim=3% update=58%
+EVAL round=40 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-40.ksv (97.280 s)
+RESULT ghost outcome: finished
+round   40 decisions=  1.97M fps= 54437 speed=258.9 km/h episode= 3820 m fell=0.00 stalled=0.00 entropy=2.03 kl=0.0074 | sim=3% update=58%
+EVOLUTION saved 00040-97.280s.ksv (97.280 s)
+RACE round=40 hours=0.01 finished 97.28 s (7421 m) boosters=29 mini_boosts=12 exceeds=13 drifting=65% collisions=0 end_nitro=2 end_gauge=0.793 last_charge_remaining_m=2.149 last_use_remaining_m=222.385 final_500_s=7.008 boost_pct=85.9 dual_pct=58.2 wall_kmh=0 slow_s=0.00 path_ratio=0.9648 start_s=3.74 start_boost=1 drifts=74 drift_s=0.855 full_s=40.03 cut_s=6.17 top_kmh=305 avg_kmh=265.0 | best=97.27999877929688
+round   41 decisions=  2.02M fps= 51771 speed=258.1 km/h episode= 3604 m fell=0.00 stalled=0.02 entropy=2.02 kl=0.0072 | sim=2% update=60%
+round   42 decisions=  2.06M fps= 54197 speed=255.4 km/h episode= 3076 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0067 | sim=2% update=58%
+round   43 decisions=  2.11M fps= 54541 speed=246.3 km/h episode= 2529 m fell=0.00 stalled=0.10 entropy=2.04 kl=0.0057 | sim=3% update=58%
+round   44 decisions=  2.16M fps= 54231 speed=256.2 km/h episode= 3520 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0065 | sim=3% update=58%
+round   45 decisions=  2.21M fps= 54567 speed=255.0 km/h episode= 2890 m fell=0.00 stalled=0.00 entropy=2.03 kl=0.0079 | sim=3% update=58%
+round   46 decisions=  2.26M fps= 54924 speed=239.8 km/h episode= 1920 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0077 | sim=3% update=58%
+round   47 decisions=  2.31M fps= 52266 speed=246.3 km/h episode= 2353 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0078 | sim=2% update=56%
+round   48 decisions=  2.36M fps= 54617 speed=255.0 km/h episode= 3217 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0077 | sim=3% update=58%
+round   49 decisions=  2.41M fps= 54492 speed=251.8 km/h episode= 3030 m fell=0.00 stalled=0.03 entropy=2.04 kl=0.0063 | sim=3% update=58%
+round   50 decisions=  2.46M fps= 54688 speed=248.1 km/h episode= 2552 m fell=0.00 stalled=0.03 entropy=2.08 kl=0.0061 | sim=3% update=58%
+round   51 decisions=  2.51M fps= 54638 speed=250.9 km/h episode= 2736 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0077 | sim=3% update=58%
+round   52 decisions=  2.56M fps= 52829 speed=257.0 km/h episode= 3549 m fell=0.00 stalled=0.02 entropy=2.05 kl=0.0073 | sim=3% update=59%
+round   53 decisions=  2.61M fps= 54481 speed=256.6 km/h episode= 3247 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0076 | sim=3% update=58%
+round   54 decisions=  2.65M fps= 54551 speed=253.1 km/h episode= 2937 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0071 | sim=3% update=58%
+round   55 decisions=  2.70M fps= 54754 speed=257.1 km/h episode= 3638 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0078 | sim=3% update=58%
+round   56 decisions=  2.75M fps= 54396 speed=257.1 km/h episode= 3578 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0082 | sim=3% update=58%
+round   57 decisions=  2.80M fps= 54921 speed=257.3 km/h episode= 3261 m fell=0.00 stalled=0.00 entropy=2.02 kl=0.0084 | sim=3% update=58%
+round   58 decisions=  2.85M fps= 52437 speed=247.3 km/h episode= 2471 m fell=0.00 stalled=0.02 entropy=2.05 kl=0.0075 | sim=2% update=55%
+round   59 decisions=  2.90M fps= 54867 speed=255.6 km/h episode= 2984 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0079 | sim=3% update=58%
+EVAL round=60 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-60.ksv (97.824 s)
+RESULT ghost outcome: finished
+round   60 decisions=  2.95M fps= 54526 speed=254.2 km/h episode= 2860 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0082 | sim=3% update=58%
+RACE round=60 hours=0.02 finished 97.82 s (7422 m) boosters=29 mini_boosts=13 exceeds=14 drifting=64% collisions=1 end_nitro=2 end_gauge=0.079 last_charge_remaining_m=92.119 last_use_remaining_m=181.448 final_500_s=6.784 boost_pct=82.7 dual_pct=55.5 wall_kmh=39 slow_s=0.00 path_ratio=0.9626 start_s=3.74 start_boost=1 drifts=74 drift_s=0.845 full_s=41.02 cut_s=8.22 top_kmh=296 avg_kmh=262.9 | best=97.27999877929688
+round   61 decisions=  3.00M fps= 51509 speed=257.8 km/h episode= 3609 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0068 | sim=2% update=60%
+round   62 decisions=  3.05M fps= 54217 speed=257.9 km/h episode= 3456 m fell=0.00 stalled=0.03 entropy=2.06 kl=0.0070 | sim=3% update=58%
+round   63 decisions=  3.10M fps= 54341 speed=253.5 km/h episode= 2983 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0077 | sim=2% update=58%
+round   64 decisions=  3.15M fps= 54833 speed=257.2 km/h episode= 3453 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0078 | sim=3% update=58%
+round   65 decisions=  3.19M fps= 54592 speed=257.6 km/h episode= 3414 m fell=0.00 stalled=0.03 entropy=2.06 kl=0.0075 | sim=2% update=58%
+round   66 decisions=  3.24M fps= 55091 speed=248.1 km/h episode= 2664 m fell=0.00 stalled=0.04 entropy=2.05 kl=0.0066 | sim=3% update=58%
+round   67 decisions=  3.29M fps= 51834 speed=246.6 km/h episode= 2456 m fell=0.00 stalled=0.07 entropy=2.07 kl=0.0070 | sim=2% update=55%
+round   68 decisions=  3.34M fps= 54443 speed=250.5 km/h episode= 2669 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0078 | sim=3% update=58%
+round   69 decisions=  3.39M fps= 54477 speed=254.8 km/h episode= 3133 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0071 | sim=3% update=58%
+round   70 decisions=  3.44M fps= 54625 speed=257.8 km/h episode= 3522 m fell=0.00 stalled=0.03 entropy=2.05 kl=0.0069 | sim=3% update=58%
+round   71 decisions=  3.49M fps= 54536 speed=257.9 km/h episode= 3818 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0076 | sim=3% update=58%
+round   72 decisions=  3.54M fps= 52462 speed=257.7 km/h episode= 3635 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0070 | sim=3% update=60%
+round   73 decisions=  3.59M fps= 54356 speed=251.6 km/h episode= 2568 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0066 | sim=3% update=58%
+round   74 decisions=  3.64M fps= 54370 speed=253.1 km/h episode= 2954 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0074 | sim=3% update=58%
+round   75 decisions=  3.69M fps= 54302 speed=247.5 km/h episode= 2472 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0076 | sim=3% update=58%
+round   76 decisions=  3.74M fps= 54417 speed=254.9 km/h episode= 3313 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0065 | sim=3% update=58%
+round   77 decisions=  3.78M fps= 54835 speed=254.5 km/h episode= 3216 m fell=0.00 stalled=0.03 entropy=2.06 kl=0.0060 | sim=3% update=58%
+round   78 decisions=  3.83M fps= 52822 speed=251.5 km/h episode= 2926 m fell=0.00 stalled=0.05 entropy=2.05 kl=0.0060 | sim=2% update=56%
+round   79 decisions=  3.88M fps= 54405 speed=253.6 km/h episode= 3027 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0068 | sim=2% update=58%
+EVAL round=80 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-80.ksv (102.656 s)
+RESULT ghost outcome: finished
+round   80 decisions=  3.93M fps= 54787 speed=251.9 km/h episode= 2745 m fell=0.00 stalled=0.05 entropy=2.08 kl=0.0056 | sim=3% update=58%
+RACE round=80 hours=0.02 finished 102.66 s (7422 m) boosters=33 mini_boosts=12 exceeds=16 drifting=63% collisions=22 end_nitro=0 end_gauge=0.540 last_charge_remaining_m=66.090 last_use_remaining_m=61.618 final_500_s=8.576 boost_pct=85.1 dual_pct=51.1 wall_kmh=795 slow_s=5.41 path_ratio=0.9656 start_s=3.74 start_boost=1 drifts=84 drift_s=0.768 full_s=31.84 cut_s=6.33 top_kmh=304 avg_kmh=251.3 | best=97.27999877929688
+round   81 decisions=  3.98M fps= 52065 speed=251.5 km/h episode= 2610 m fell=0.00 stalled=0.03 entropy=2.06 kl=0.0064 | sim=2% update=60%
+round   82 decisions=  4.03M fps= 53445 speed=258.8 km/h episode= 3956 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0071 | sim=3% update=58%
+round   83 decisions=  4.08M fps= 49495 speed=254.3 km/h episode= 3082 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0074 | sim=2% update=55%
+round   84 decisions=  4.13M fps= 54691 speed=251.9 km/h episode= 2941 m fell=0.00 stalled=0.03 entropy=2.07 kl=0.0064 | sim=3% update=58%
+round   85 decisions=  4.18M fps= 51349 speed=258.6 km/h episode= 3944 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0070 | sim=2% update=58%
+round   86 decisions=  4.23M fps= 48312 speed=259.1 km/h episode= 3870 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0072 | sim=2% update=61%
+round   87 decisions=  4.28M fps= 54378 speed=253.7 km/h episode= 3038 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0083 | sim=3% update=58%
+round   88 decisions=  4.33M fps= 54247 speed=255.4 km/h episode= 3111 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0073 | sim=3% update=58%
+round   89 decisions=  4.37M fps= 54290 speed=255.1 km/h episode= 3133 m fell=0.00 stalled=0.06 entropy=2.06 kl=0.0068 | sim=3% update=58%
+round   90 decisions=  4.42M fps= 54359 speed=250.9 km/h episode= 2569 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0070 | sim=2% update=58%
+round   91 decisions=  4.47M fps= 54581 speed=253.9 km/h episode= 3008 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0079 | sim=3% update=58%
+round   92 decisions=  4.52M fps= 52516 speed=256.6 km/h episode= 3307 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0088 | sim=2% update=57%
+round   93 decisions=  4.57M fps= 54524 speed=255.6 km/h episode= 3210 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0079 | sim=3% update=58%
+round   94 decisions=  4.62M fps= 54589 speed=253.9 km/h episode= 3049 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0078 | sim=3% update=58%
+round   95 decisions=  4.67M fps= 54493 speed=250.4 km/h episode= 2527 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0076 | sim=3% update=58%
+round   96 decisions=  4.72M fps= 54377 speed=254.0 km/h episode= 2906 m fell=0.00 stalled=0.02 entropy=2.05 kl=0.0068 | sim=3% update=58%
+round   97 decisions=  4.77M fps= 52285 speed=255.3 km/h episode= 3252 m fell=0.00 stalled=0.03 entropy=2.04 kl=0.0075 | sim=2% update=60%
+round   98 decisions=  4.82M fps= 54594 speed=254.2 km/h episode= 2964 m fell=0.00 stalled=0.00 entropy=2.03 kl=0.0074 | sim=3% update=58%
+round   99 decisions=  4.87M fps= 54426 speed=252.8 km/h episode= 3148 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0069 | sim=3% update=58%
+EVAL round=100 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-100.ksv (99.968 s)
+RESULT ghost outcome: finished
+round  100 decisions=  4.92M fps= 54630 speed=251.4 km/h episode= 2753 m fell=0.00 stalled=0.05 entropy=2.05 kl=0.0062 | sim=3% update=58%
+RACE round=100 hours=0.03 finished 99.97 s (7421 m) boosters=32 mini_boosts=16 exceeds=14 drifting=65% collisions=9 end_nitro=2 end_gauge=0.090 last_charge_remaining_m=88.185 last_use_remaining_m=175.525 final_500_s=6.720 boost_pct=83.3 dual_pct=54.8 wall_kmh=426 slow_s=2.30 path_ratio=0.9666 start_s=3.74 start_boost=1 drifts=81 drift_s=0.798 full_s=37.95 cut_s=11.75 top_kmh=298 avg_kmh=258.3 | best=97.27999877929688
+round  101 decisions=  4.96M fps= 52524 speed=254.8 km/h episode= 2909 m fell=0.00 stalled=0.00 entropy=2.03 kl=0.0070 | sim=3% update=57%
+round  102 decisions=  5.01M fps= 53007 speed=250.8 km/h episode= 2830 m fell=0.00 stalled=0.02 entropy=2.05 kl=0.0072 | sim=2% update=58%
+round  103 decisions=  5.06M fps= 54335 speed=257.5 km/h episode= 3765 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0076 | sim=3% update=58%
+round  104 decisions=  5.11M fps= 54518 speed=250.7 km/h episode= 2731 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0074 | sim=3% update=58%
+round  105 decisions=  5.16M fps= 54463 speed=259.2 km/h episode= 3759 m fell=0.00 stalled=0.00 entropy=2.03 kl=0.0075 | sim=3% update=58%
+round  106 decisions=  5.21M fps= 51914 speed=252.5 km/h episode= 2818 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0078 | sim=3% update=60%
+round  107 decisions=  5.26M fps= 54351 speed=256.4 km/h episode= 3293 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0065 | sim=3% update=58%
+round  108 decisions=  5.31M fps= 54532 speed=255.0 km/h episode= 3024 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0078 | sim=3% update=58%
+round  109 decisions=  5.36M fps= 54215 speed=256.1 km/h episode= 3474 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0080 | sim=3% update=58%
+round  110 decisions=  5.41M fps= 54021 speed=256.6 km/h episode= 3677 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0080 | sim=3% update=58%
+round  111 decisions=  5.46M fps= 54835 speed=255.5 km/h episode= 3093 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0077 | sim=3% update=58%
+round  112 decisions=  5.51M fps= 52827 speed=254.9 km/h episode= 3164 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0072 | sim=3% update=56%
+round  113 decisions=  5.55M fps= 54470 speed=253.4 km/h episode= 3093 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0070 | sim=3% update=58%
+round  114 decisions=  5.60M fps= 54850 speed=257.8 km/h episode= 3787 m fell=0.00 stalled=0.06 entropy=2.02 kl=0.0067 | sim=3% update=58%
+round  115 decisions=  5.65M fps= 50313 speed=253.5 km/h episode= 3046 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0060 | sim=2% update=53%
+round  116 decisions=  5.70M fps= 54273 speed=252.2 km/h episode= 3116 m fell=0.00 stalled=0.03 entropy=2.05 kl=0.0075 | sim=3% update=58%
+round  117 decisions=  5.75M fps= 52525 speed=244.9 km/h episode= 2389 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0078 | sim=3% update=60%
+round  118 decisions=  5.80M fps= 54365 speed=254.1 km/h episode= 2855 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0077 | sim=3% update=58%
+round  119 decisions=  5.85M fps= 54674 speed=257.0 km/h episode= 3388 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0071 | sim=3% update=58%
+EVAL round=120 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-120.ksv (97.472 s)
+RESULT ghost outcome: finished
+round  120 decisions=  5.90M fps= 54669 speed=254.1 km/h episode= 3017 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0077 | sim=3% update=58%
+RACE round=120 hours=0.03 finished 97.47 s (7422 m) boosters=30 mini_boosts=14 exceeds=13 drifting=66% collisions=0 end_nitro=1 end_gauge=0.063 last_charge_remaining_m=92.802 last_use_remaining_m=183.053 final_500_s=6.944 boost_pct=84.1 dual_pct=56.4 wall_kmh=0 slow_s=0.00 path_ratio=0.9677 start_s=3.74 start_boost=1 drifts=75 drift_s=0.855 full_s=32.67 cut_s=10.31 top_kmh=302 avg_kmh=265.2 | best=97.27999877929688
+round  121 decisions=  5.95M fps= 52406 speed=251.3 km/h episode= 2698 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0074 | sim=3% update=56%
+round  122 decisions=  6.00M fps= 54296 speed=255.2 km/h episode= 3179 m fell=0.00 stalled=0.00 entropy=2.02 kl=0.0063 | sim=2% update=57%
+round  123 decisions=  6.05M fps= 54494 speed=249.9 km/h episode= 2746 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0071 | sim=3% update=58%
+round  124 decisions=  6.09M fps= 54805 speed=259.9 km/h episode= 4035 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0077 | sim=3% update=58%
+round  125 decisions=  6.14M fps= 54718 speed=253.9 km/h episode= 2983 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0077 | sim=3% update=58%
+round  126 decisions=  6.19M fps= 52815 speed=256.3 km/h episode= 3153 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0066 | sim=3% update=60%
+round  127 decisions=  6.24M fps= 54081 speed=253.2 km/h episode= 2987 m fell=0.03 stalled=0.03 entropy=2.05 kl=0.0047 | sim=2% update=58%
+round  128 decisions=  6.29M fps= 54567 speed=250.9 km/h episode= 2608 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0075 | sim=3% update=58%
+round  129 decisions=  6.34M fps= 54829 speed=249.4 km/h episode= 2652 m fell=0.00 stalled=0.03 entropy=2.08 kl=0.0068 | sim=3% update=58%
+round  130 decisions=  6.39M fps= 54651 speed=258.0 km/h episode= 3364 m fell=0.00 stalled=0.03 entropy=2.06 kl=0.0065 | sim=3% update=58%
+round  131 decisions=  6.44M fps= 54503 speed=257.7 km/h episode= 3325 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0071 | sim=3% update=58%
+round  132 decisions=  6.49M fps= 52965 speed=261.1 km/h episode= 4318 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0068 | sim=3% update=56%
+round  133 decisions=  6.54M fps= 54436 speed=251.9 km/h episode= 2923 m fell=0.00 stalled=0.03 entropy=2.04 kl=0.0059 | sim=3% update=58%
+round  134 decisions=  6.59M fps= 54625 speed=259.5 km/h episode= 3824 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0070 | sim=3% update=58%
+round  135 decisions=  6.64M fps= 54520 speed=258.1 km/h episode= 3678 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0072 | sim=3% update=58%
+round  136 decisions=  6.68M fps= 54484 speed=253.1 km/h episode= 3048 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0068 | sim=3% update=58%
+round  137 decisions=  6.73M fps= 52129 speed=246.2 km/h episode= 2551 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0077 | sim=2% update=60%
+round  138 decisions=  6.78M fps= 54390 speed=256.9 km/h episode= 3353 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0083 | sim=3% update=58%
+round  139 decisions=  6.83M fps= 54607 speed=255.6 km/h episode= 3378 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0069 | sim=3% update=58%
+EVAL round=140 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-140.ksv (98.256 s)
+RESULT ghost outcome: finished
+round  140 decisions=  6.88M fps= 54559 speed=248.3 km/h episode= 2424 m fell=0.03 stalled=0.00 entropy=2.06 kl=0.0053 | sim=3% update=58%
+RACE round=140 hours=0.04 finished 98.26 s (7421 m) boosters=29 mini_boosts=8 exceeds=13 drifting=65% collisions=0 end_nitro=2 end_gauge=0.092 last_charge_remaining_m=93.095 last_use_remaining_m=171.604 final_500_s=6.800 boost_pct=85.7 dual_pct=58.4 wall_kmh=0 slow_s=0.00 path_ratio=0.9669 start_s=3.74 start_boost=1 drifts=74 drift_s=0.859 full_s=38.18 cut_s=4.91 top_kmh=296 avg_kmh=262.9 | best=97.27999877929688
+round  141 decisions=  6.93M fps= 52938 speed=254.1 km/h episode= 3052 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0076 | sim=3% update=58%
+round  142 decisions=  6.98M fps= 54268 speed=258.0 km/h episode= 3543 m fell=0.00 stalled=0.04 entropy=2.08 kl=0.0081 | sim=2% update=57%
+round  143 decisions=  7.03M fps= 54713 speed=254.5 km/h episode= 3198 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0067 | sim=3% update=58%
+round  144 decisions=  7.08M fps= 54700 speed=260.5 km/h episode= 3867 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0078 | sim=3% update=58%
+round  145 decisions=  7.13M fps= 54544 speed=259.7 km/h episode= 3844 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0079 | sim=3% update=58%
+round  146 decisions=  7.18M fps= 52472 speed=260.1 km/h episode= 3661 m fell=0.00 stalled=0.02 entropy=2.08 kl=0.0064 | sim=3% update=60%
+round  147 decisions=  7.23M fps= 51559 speed=252.9 km/h episode= 3091 m fell=0.00 stalled=0.03 entropy=2.08 kl=0.0069 | sim=2% update=58%
+round  148 decisions=  7.27M fps= 54860 speed=255.8 km/h episode= 3475 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0070 | sim=3% update=58%
+round  149 decisions=  7.32M fps= 54458 speed=254.6 km/h episode= 3305 m fell=0.00 stalled=0.03 entropy=2.07 kl=0.0066 | sim=3% update=58%
+round  150 decisions=  7.37M fps= 54771 speed=256.7 km/h episode= 3473 m fell=0.00 stalled=0.03 entropy=2.08 kl=0.0076 | sim=3% update=58%
+round  151 decisions=  7.42M fps= 54056 speed=249.0 km/h episode= 2784 m fell=0.03 stalled=0.00 entropy=2.05 kl=0.0064 | sim=3% update=58%
+round  152 decisions=  7.47M fps= 52984 speed=251.4 km/h episode= 2779 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0077 | sim=2% update=57%
+round  153 decisions=  7.52M fps= 54543 speed=248.1 km/h episode= 2499 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0075 | sim=2% update=58%
+round  154 decisions=  7.57M fps= 54013 speed=249.2 km/h episode= 2605 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0081 | sim=3% update=58%
+round  155 decisions=  7.62M fps= 54480 speed=257.5 km/h episode= 3518 m fell=0.00 stalled=0.03 entropy=2.08 kl=0.0078 | sim=3% update=58%
+round  156 decisions=  7.67M fps= 54858 speed=256.1 km/h episode= 3236 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0078 | sim=3% update=58%
+round  157 decisions=  7.72M fps= 52612 speed=250.9 km/h episode= 2734 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0079 | sim=3% update=59%
+round  158 decisions=  7.77M fps= 54288 speed=257.7 km/h episode= 3558 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0078 | sim=3% update=58%
+round  159 decisions=  7.82M fps= 54709 speed=256.9 km/h episode= 3497 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0089 | sim=3% update=58%
+EVAL round=160 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-160.ksv (99.072 s)
+RESULT ghost outcome: finished
+round  160 decisions=  7.86M fps= 54462 speed=232.0 km/h episode= 1604 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0068 | sim=3% update=58%
+RACE round=160 hours=0.04 finished 99.07 s (7422 m) boosters=30 mini_boosts=12 exceeds=14 drifting=65% collisions=3 end_nitro=2 end_gauge=0.070 last_charge_remaining_m=90.896 last_use_remaining_m=177.273 final_500_s=6.784 boost_pct=85.5 dual_pct=56.5 wall_kmh=276 slow_s=1.54 path_ratio=0.9696 start_s=3.74 start_boost=1 drifts=77 drift_s=0.841 full_s=33.95 cut_s=4.34 top_kmh=300 avg_kmh=261.5 | best=97.27999877929688
+round  161 decisions=  7.91M fps= 52687 speed=252.7 km/h episode= 2970 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0070 | sim=2% update=57%
+round  162 decisions=  7.96M fps= 53870 speed=242.4 km/h episode= 1924 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0072 | sim=2% update=57%
+round  163 decisions=  8.01M fps= 54518 speed=255.3 km/h episode= 3250 m fell=0.00 stalled=0.03 entropy=2.07 kl=0.0071 | sim=3% update=58%
+round  164 decisions=  8.06M fps= 54207 speed=260.3 km/h episode= 4016 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0079 | sim=3% update=58%
+round  165 decisions=  8.11M fps= 54696 speed=253.5 km/h episode= 3174 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0082 | sim=3% update=58%
+round  166 decisions=  8.16M fps= 52650 speed=255.0 km/h episode= 3447 m fell=0.00 stalled=0.03 entropy=2.07 kl=0.0077 | sim=3% update=60%
+round  167 decisions=  8.21M fps= 54230 speed=252.5 km/h episode= 2865 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0060 | sim=3% update=58%
+round  168 decisions=  8.26M fps= 54735 speed=254.7 km/h episode= 2830 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0079 | sim=3% update=58%
+round  169 decisions=  8.31M fps= 54519 speed=253.8 km/h episode= 3050 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0081 | sim=3% update=58%
+round  170 decisions=  8.36M fps= 54679 speed=247.9 km/h episode= 2292 m fell=0.00 stalled=0.05 entropy=2.06 kl=0.0067 | sim=3% update=58%
+round  171 decisions=  8.40M fps= 54247 speed=257.1 km/h episode= 3341 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0064 | sim=3% update=58%
+round  172 decisions=  8.45M fps= 53289 speed=252.9 km/h episode= 2893 m fell=0.00 stalled=0.03 entropy=2.07 kl=0.0059 | sim=3% update=57%
+round  173 decisions=  8.50M fps= 54413 speed=251.7 km/h episode= 2782 m fell=0.00 stalled=0.03 entropy=2.07 kl=0.0078 | sim=3% update=58%
+round  174 decisions=  8.55M fps= 54511 speed=248.9 km/h episode= 2513 m fell=0.00 stalled=0.03 entropy=2.10 kl=0.0067 | sim=3% update=58%
+round  175 decisions=  8.60M fps= 54246 speed=249.9 km/h episode= 2555 m fell=0.00 stalled=0.05 entropy=2.07 kl=0.0070 | sim=2% update=57%
+round  176 decisions=  8.65M fps= 54904 speed=256.1 km/h episode= 3271 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0074 | sim=3% update=58%
+round  177 decisions=  8.70M fps= 52754 speed=258.0 km/h episode= 3511 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0076 | sim=3% update=60%
+round  178 decisions=  8.75M fps= 54309 speed=251.0 km/h episode= 2841 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0078 | sim=3% update=58%
+round  179 decisions=  8.80M fps= 54311 speed=259.8 km/h episode= 3772 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0074 | sim=3% update=58%
+EVAL round=180 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-180.ksv (98.720 s)
+RESULT ghost outcome: finished
+round  180 decisions=  8.85M fps= 54213 speed=256.3 km/h episode= 3371 m fell=0.00 stalled=0.03 entropy=2.08 kl=0.0070 | sim=2% update=58%
+RACE round=180 hours=0.05 finished 98.72 s (7422 m) boosters=29 mini_boosts=12 exceeds=14 drifting=66% collisions=5 end_nitro=2 end_gauge=0.084 last_charge_remaining_m=90.210 last_use_remaining_m=176.664 final_500_s=6.848 boost_pct=83.9 dual_pct=56.6 wall_kmh=258 slow_s=0.29 path_ratio=0.9655 start_s=3.74 start_boost=1 drifts=77 drift_s=0.851 full_s=33.76 cut_s=6.24 top_kmh=302 avg_kmh=261.3 | best=97.27999877929688
+round  181 decisions=  8.90M fps= 52402 speed=260.1 km/h episode= 3898 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0075 | sim=2% update=58%
+round  182 decisions=  8.95M fps= 53972 speed=254.6 km/h episode= 3270 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0071 | sim=2% update=57%
+round  183 decisions=  8.99M fps= 54302 speed=259.3 km/h episode= 3597 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0071 | sim=3% update=58%
+round  184 decisions=  9.04M fps= 54347 speed=258.6 km/h episode= 3617 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0076 | sim=3% update=58%
+round  185 decisions=  9.09M fps= 54611 speed=261.9 km/h episode= 3961 m fell=0.00 stalled=0.00 entropy=2.04 kl=0.0067 | sim=3% update=58%
+round  186 decisions=  9.14M fps= 51909 speed=251.0 km/h episode= 2636 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0071 | sim=2% update=60%
+round  187 decisions=  9.19M fps= 54524 speed=258.0 km/h episode= 3448 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0079 | sim=3% update=58%
+round  188 decisions=  9.24M fps= 54576 speed=242.6 km/h episode= 2086 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0073 | sim=2% update=58%
+round  189 decisions=  9.29M fps= 54583 speed=256.1 km/h episode= 3400 m fell=0.03 stalled=0.03 entropy=2.08 kl=0.0051 | sim=3% update=58%
+round  190 decisions=  9.34M fps= 54594 speed=254.1 km/h episode= 2970 m fell=0.00 stalled=0.06 entropy=2.09 kl=0.0057 | sim=3% update=58%
+round  191 decisions=  9.39M fps= 54619 speed=255.2 km/h episode= 3320 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0075 | sim=3% update=58%
+round  192 decisions=  9.44M fps= 53001 speed=259.1 km/h episode= 3610 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0067 | sim=3% update=57%
+round  193 decisions=  9.49M fps= 54400 speed=253.4 km/h episode= 3273 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0072 | sim=2% update=57%
+round  194 decisions=  9.54M fps= 54490 speed=244.9 km/h episode= 2713 m fell=0.00 stalled=0.04 entropy=2.07 kl=0.0076 | sim=2% update=58%
+round  195 decisions=  9.58M fps= 54546 speed=256.9 km/h episode= 3311 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0069 | sim=3% update=58%
+round  196 decisions=  9.63M fps= 54396 speed=253.0 km/h episode= 2939 m fell=0.00 stalled=0.02 entropy=2.09 kl=0.0071 | sim=3% update=58%
+round  197 decisions=  9.68M fps= 52527 speed=252.7 km/h episode= 2876 m fell=0.00 stalled=0.03 entropy=2.07 kl=0.0069 | sim=3% update=60%
+round  198 decisions=  9.73M fps= 54455 speed=253.4 km/h episode= 3059 m fell=0.00 stalled=0.03 entropy=2.05 kl=0.0069 | sim=3% update=58%
+round  199 decisions=  9.78M fps= 54282 speed=259.3 km/h episode= 4019 m fell=0.00 stalled=0.03 entropy=2.09 kl=0.0072 | sim=3% update=58%
+EVAL round=200 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-200.ksv (97.824 s)
+RESULT ghost outcome: finished
+round  200 decisions=  9.83M fps= 54622 speed=253.7 km/h episode= 3014 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0068 | sim=3% update=57%
+RACE round=200 hours=0.06 finished 97.82 s (7422 m) boosters=29 mini_boosts=12 exceeds=13 drifting=64% collisions=2 end_nitro=2 end_gauge=0.085 last_charge_remaining_m=91.099 last_use_remaining_m=170.098 final_500_s=6.752 boost_pct=84.9 dual_pct=57.3 wall_kmh=77 slow_s=0.13 path_ratio=0.9662 start_s=3.74 start_boost=1 drifts=74 drift_s=0.844 full_s=37.57 cut_s=6.04 top_kmh=306 avg_kmh=263.9 | best=97.27999877929688
+round  201 decisions=  9.88M fps= 52239 speed=247.3 km/h episode= 2606 m fell=0.00 stalled=0.00 entropy=2.05 kl=0.0074 | sim=2% update=57%
+round  202 decisions=  9.93M fps= 54396 speed=256.1 km/h episode= 3403 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0077 | sim=3% update=58%
+round  203 decisions=  9.98M fps= 54217 speed=255.2 km/h episode= 3262 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0077 | sim=2% update=58%
+round  204 decisions= 10.03M fps= 54678 speed=253.0 km/h episode= 2945 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0072 | sim=3% update=58%
+round  205 decisions= 10.08M fps= 54550 speed=257.2 km/h episode= 3577 m fell=0.00 stalled=0.11 entropy=2.10 kl=0.0043 | sim=3% update=58%
+round  206 decisions= 10.13M fps= 52932 speed=254.0 km/h episode= 2912 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0074 | sim=3% update=60%
+round  207 decisions= 10.17M fps= 54573 speed=253.4 km/h episode= 2771 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0064 | sim=3% update=58%
+round  208 decisions= 10.22M fps= 54214 speed=260.9 km/h episode= 4076 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0060 | sim=2% update=58%
+round  209 decisions= 10.27M fps= 54184 speed=254.2 km/h episode= 2996 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0080 | sim=3% update=58%
+round  210 decisions= 10.32M fps= 54417 speed=253.7 km/h episode= 3169 m fell=0.00 stalled=0.03 entropy=2.09 kl=0.0075 | sim=3% update=58%
+round  211 decisions= 10.37M fps= 53223 speed=259.1 km/h episode= 3723 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0076 | sim=3% update=59%
+round  212 decisions= 10.42M fps= 51813 speed=251.2 km/h episode= 2894 m fell=0.00 stalled=0.04 entropy=2.09 kl=0.0074 | sim=2% update=55%
+round  213 decisions= 10.47M fps= 54086 speed=254.4 km/h episode= 3110 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0078 | sim=2% update=58%
+round  214 decisions= 10.52M fps= 54456 speed=257.5 km/h episode= 3279 m fell=0.00 stalled=0.03 entropy=2.09 kl=0.0067 | sim=3% update=58%
+round  215 decisions= 10.57M fps= 54288 speed=255.7 km/h episode= 2967 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0074 | sim=2% update=58%
+round  216 decisions= 10.62M fps= 54261 speed=253.6 km/h episode= 3072 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0085 | sim=3% update=58%
+round  217 decisions= 10.67M fps= 48160 speed=245.4 km/h episode= 2420 m fell=0.00 stalled=0.08 entropy=2.08 kl=0.0061 | sim=2% update=63%
+round  218 decisions= 10.72M fps= 54648 speed=252.2 km/h episode= 3126 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0066 | sim=3% update=58%
+round  219 decisions= 10.76M fps= 54484 speed=255.6 km/h episode= 3446 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0079 | sim=3% update=58%
+EVAL round=220 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-220.ksv (98.640 s)
+RESULT ghost outcome: finished
+round  220 decisions= 10.81M fps= 54878 speed=256.1 km/h episode= 3319 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0077 | sim=3% update=58%
+RACE round=220 hours=0.06 finished 98.64 s (7422 m) boosters=29 mini_boosts=10 exceeds=14 drifting=64% collisions=3 end_nitro=2 end_gauge=0.087 last_charge_remaining_m=89.263 last_use_remaining_m=174.868 final_500_s=6.736 boost_pct=86.7 dual_pct=59.5 wall_kmh=205 slow_s=0.26 path_ratio=0.9692 start_s=3.74 start_boost=1 drifts=74 drift_s=0.854 full_s=37.02 cut_s=3.48 top_kmh=303 avg_kmh=262.5 | best=97.27999877929688
+round  221 decisions= 10.86M fps= 52574 speed=254.0 km/h episode= 2866 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0073 | sim=2% update=56%
+round  222 decisions= 10.91M fps= 54148 speed=251.0 km/h episode= 2742 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0074 | sim=2% update=58%
+round  223 decisions= 10.96M fps= 54213 speed=251.4 km/h episode= 2533 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0069 | sim=3% update=58%
+round  224 decisions= 11.01M fps= 54499 speed=254.5 km/h episode= 3001 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0070 | sim=3% update=57%
+round  225 decisions= 11.06M fps= 54481 speed=254.4 km/h episode= 3119 m fell=0.00 stalled=0.03 entropy=2.08 kl=0.0072 | sim=3% update=58%
+round  226 decisions= 11.11M fps= 52709 speed=255.2 km/h episode= 3329 m fell=0.00 stalled=0.03 entropy=2.07 kl=0.0073 | sim=2% update=59%
+round  227 decisions= 11.16M fps= 54434 speed=256.0 km/h episode= 3599 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0074 | sim=3% update=58%
+round  228 decisions= 11.21M fps= 54409 speed=252.6 km/h episode= 2928 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0071 | sim=3% update=58%
+round  229 decisions= 11.26M fps= 54587 speed=250.7 km/h episode= 2806 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0072 | sim=3% update=58%
+round  230 decisions= 11.30M fps= 54574 speed=254.9 km/h episode= 3318 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0065 | sim=3% update=58%
+round  231 decisions= 11.35M fps= 54342 speed=254.4 km/h episode= 3176 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0074 | sim=3% update=58%
+round  232 decisions= 11.40M fps= 53200 speed=249.8 km/h episode= 2487 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0077 | sim=3% update=56%
+round  233 decisions= 11.45M fps= 54217 speed=249.1 km/h episode= 2594 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0073 | sim=3% update=58%
+round  234 decisions= 11.50M fps= 54413 speed=254.7 km/h episode= 3379 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0078 | sim=3% update=58%
+round  235 decisions= 11.55M fps= 54359 speed=251.9 km/h episode= 3201 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0072 | sim=3% update=58%
+round  236 decisions= 11.60M fps= 54425 speed=255.2 km/h episode= 3478 m fell=0.00 stalled=0.05 entropy=2.08 kl=0.0061 | sim=3% update=58%
+round  237 decisions= 11.65M fps= 52117 speed=256.2 km/h episode= 3664 m fell=0.00 stalled=0.03 entropy=2.06 kl=0.0059 | sim=2% update=59%
+round  238 decisions= 11.70M fps= 54150 speed=258.3 km/h episode= 3801 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0071 | sim=3% update=58%
+round  239 decisions= 11.75M fps= 54676 speed=255.4 km/h episode= 3185 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0064 | sim=3% update=58%
+EVAL round=240 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-240.ksv (98.416 s)
+RESULT ghost outcome: finished
+round  240 decisions= 11.80M fps= 54559 speed=247.1 km/h episode= 2772 m fell=0.00 stalled=0.00 entropy=2.06 kl=0.0065 | sim=3% update=58%
+RACE round=240 hours=0.07 finished 98.42 s (7422 m) boosters=29 mini_boosts=10 exceeds=14 drifting=65% collisions=5 end_nitro=2 end_gauge=0.233 last_charge_remaining_m=76.557 last_use_remaining_m=172.027 final_500_s=6.832 boost_pct=86.0 dual_pct=58.6 wall_kmh=206 slow_s=0.42 path_ratio=0.9647 start_s=3.74 start_boost=1 drifts=76 drift_s=0.845 full_s=27.14 cut_s=4.44 top_kmh=296 avg_kmh=261.9 | best=97.27999877929688
+round  241 decisions= 11.85M fps= 52455 speed=257.9 km/h episode= 3536 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0064 | sim=2% update=56%
+round  242 decisions= 11.89M fps= 54351 speed=257.9 km/h episode= 3564 m fell=0.00 stalled=0.03 entropy=2.10 kl=0.0064 | sim=2% update=58%
+round  243 decisions= 11.94M fps= 54515 speed=256.9 km/h episode= 3506 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0079 | sim=3% update=58%
+round  244 decisions= 11.99M fps= 54261 speed=254.1 km/h episode= 3078 m fell=0.00 stalled=0.03 entropy=2.08 kl=0.0067 | sim=3% update=58%
+round  245 decisions= 12.04M fps= 54757 speed=257.2 km/h episode= 3541 m fell=0.00 stalled=0.03 entropy=2.09 kl=0.0070 | sim=3% update=57%
+round  246 decisions= 12.09M fps= 52361 speed=256.0 km/h episode= 3299 m fell=0.00 stalled=0.00 entropy=2.07 kl=0.0064 | sim=2% update=59%
+round  247 decisions= 12.14M fps= 54375 speed=255.7 km/h episode= 3285 m fell=0.00 stalled=0.03 entropy=2.08 kl=0.0060 | sim=3% update=58%
+round  248 decisions= 12.19M fps= 54653 speed=253.8 km/h episode= 3151 m fell=0.00 stalled=0.03 entropy=2.09 kl=0.0059 | sim=3% update=58%
+round  249 decisions= 12.24M fps= 53964 speed=251.3 km/h episode= 3044 m fell=0.00 stalled=0.05 entropy=2.08 kl=0.0062 | sim=3% update=58%
+round  250 decisions= 12.29M fps= 54644 speed=256.3 km/h episode= 3444 m fell=0.00 stalled=0.02 entropy=2.10 kl=0.0065 | sim=3% update=57%
+round  251 decisions= 12.34M fps= 54605 speed=258.0 km/h episode= 3751 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0074 | sim=3% update=58%
+round  252 decisions= 12.39M fps= 52717 speed=252.9 km/h episode= 3027 m fell=0.00 stalled=0.03 entropy=2.09 kl=0.0061 | sim=3% update=56%
+round  253 decisions= 12.44M fps= 54277 speed=253.8 km/h episode= 3044 m fell=0.00 stalled=0.05 entropy=2.08 kl=0.0072 | sim=2% update=58%
+round  254 decisions= 12.48M fps= 54347 speed=246.2 km/h episode= 2443 m fell=0.00 stalled=0.02 entropy=2.09 kl=0.0068 | sim=3% update=58%
+round  255 decisions= 12.53M fps= 54502 speed=253.2 km/h episode= 3034 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0077 | sim=3% update=58%
+round  256 decisions= 12.58M fps= 54300 speed=251.6 km/h episode= 2746 m fell=0.00 stalled=0.00 entropy=2.08 kl=0.0075 | sim=3% update=58%
+round  257 decisions= 12.63M fps= 52237 speed=252.2 km/h episode= 2713 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0079 | sim=2% update=60%
+round  258 decisions= 12.68M fps= 54312 speed=251.3 km/h episode= 2973 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0075 | sim=3% update=57%
+round  259 decisions= 12.73M fps= 54470 speed=256.0 km/h episode= 3480 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0072 | sim=3% update=58%
+EVAL round=260 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-260.ksv (98.336 s)
+RESULT ghost outcome: finished
+round  260 decisions= 12.78M fps= 54480 speed=253.3 km/h episode= 3048 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0069 | sim=3% update=58%
+RACE round=260 hours=0.07 finished 98.34 s (7421 m) boosters=30 mini_boosts=15 exceeds=14 drifting=63% collisions=3 end_nitro=1 end_gauge=0.290 last_charge_remaining_m=23.183 last_use_remaining_m=21.952 final_500_s=7.424 boost_pct=83.4 dual_pct=55.5 wall_kmh=354 slow_s=0.74 path_ratio=0.9680 start_s=3.74 start_boost=1 drifts=72 drift_s=0.867 full_s=35.52 cut_s=8.19 top_kmh=304 avg_kmh=263.0 | best=97.27999877929688
+round  261 decisions= 12.83M fps= 52452 speed=256.8 km/h episode= 3415 m fell=0.00 stalled=0.02 entropy=2.09 kl=0.0073 | sim=2% update=56%
+round  262 decisions= 12.88M fps= 54104 speed=251.1 km/h episode= 2848 m fell=0.03 stalled=0.03 entropy=2.08 kl=0.0055 | sim=2% update=58%
+round  263 decisions= 12.93M fps= 54486 speed=259.7 km/h episode= 3855 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0057 | sim=3% update=58%
+round  264 decisions= 12.98M fps= 54419 speed=254.4 km/h episode= 2990 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0078 | sim=3% update=58%
+round  265 decisions= 13.03M fps= 54466 speed=243.6 km/h episode= 2119 m fell=0.00 stalled=0.03 entropy=2.09 kl=0.0063 | sim=3% update=58%
+round  266 decisions= 13.07M fps= 52147 speed=256.3 km/h episode= 3472 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0075 | sim=3% update=60%
+round  267 decisions= 13.12M fps= 54373 speed=257.6 km/h episode= 3906 m fell=0.00 stalled=0.04 entropy=2.12 kl=0.0073 | sim=3% update=58%
+round  268 decisions= 13.17M fps= 54549 speed=250.5 km/h episode= 2836 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0070 | sim=3% update=58%
+round  269 decisions= 13.22M fps= 54356 speed=255.6 km/h episode= 3464 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0068 | sim=3% update=58%
+round  270 decisions= 13.27M fps= 54466 speed=255.7 km/h episode= 3328 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0080 | sim=3% update=58%
+round  271 decisions= 13.32M fps= 54844 speed=253.8 km/h episode= 3134 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0079 | sim=3% update=58%
+round  272 decisions= 13.37M fps= 52990 speed=250.2 km/h episode= 2730 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0077 | sim=3% update=56%
+round  273 decisions= 13.42M fps= 54246 speed=256.4 km/h episode= 3448 m fell=0.00 stalled=0.03 entropy=2.11 kl=0.0064 | sim=3% update=58%
+round  274 decisions= 13.47M fps= 54432 speed=256.5 km/h episode= 3540 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0079 | sim=3% update=58%
+round  275 decisions= 13.52M fps= 53701 speed=256.2 km/h episode= 3370 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0085 | sim=2% update=58%
+round  276 decisions= 13.57M fps= 52312 speed=258.4 km/h episode= 3901 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0071 | sim=2% update=57%
+round  277 decisions= 13.62M fps= 52551 speed=248.1 km/h episode= 2500 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0073 | sim=2% update=59%
+round  278 decisions= 13.66M fps= 54572 speed=257.7 km/h episode= 3486 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0076 | sim=3% update=58%
+round  279 decisions= 13.71M fps= 54648 speed=247.7 km/h episode= 2750 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0071 | sim=3% update=57%
+EVAL round=280 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-280.ksv (98.080 s)
+RESULT ghost outcome: finished
+round  280 decisions= 13.76M fps= 54469 speed=255.5 km/h episode= 3500 m fell=0.00 stalled=0.03 entropy=2.10 kl=0.0068 | sim=3% update=58%
+RACE round=280 hours=0.08 finished 98.08 s (7422 m) boosters=30 mini_boosts=14 exceeds=14 drifting=64% collisions=5 end_nitro=1 end_gauge=0.137 last_charge_remaining_m=14.897 last_use_remaining_m=13.413 final_500_s=7.072 boost_pct=83.5 dual_pct=55.8 wall_kmh=327 slow_s=0.00 path_ratio=0.9685 start_s=3.74 start_boost=1 drifts=76 drift_s=0.821 full_s=40.13 cut_s=8.13 top_kmh=305 avg_kmh=263.9 | best=97.27999877929688
+round  281 decisions= 13.81M fps= 52288 speed=257.3 km/h episode= 3440 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0075 | sim=2% update=56%
+round  282 decisions= 13.86M fps= 54195 speed=259.7 km/h episode= 4125 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0068 | sim=2% update=58%
+round  283 decisions= 13.91M fps= 54618 speed=249.8 km/h episode= 2493 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0082 | sim=3% update=58%
+round  284 decisions= 13.96M fps= 54441 speed=257.8 km/h episode= 3386 m fell=0.00 stalled=0.03 entropy=2.12 kl=0.0059 | sim=3% update=58%
+round  285 decisions= 14.01M fps= 54521 speed=250.0 km/h episode= 2891 m fell=0.00 stalled=0.03 entropy=2.10 kl=0.0063 | sim=3% update=58%
+round  286 decisions= 14.06M fps= 52766 speed=252.9 km/h episode= 2941 m fell=0.00 stalled=0.05 entropy=2.09 kl=0.0058 | sim=3% update=59%
+round  287 decisions= 14.11M fps= 54449 speed=256.0 km/h episode= 3323 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0060 | sim=3% update=58%
+round  288 decisions= 14.16M fps= 54348 speed=256.5 km/h episode= 3427 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0071 | sim=2% update=58%
+round  289 decisions= 14.20M fps= 54509 speed=250.7 km/h episode= 2832 m fell=0.00 stalled=0.05 entropy=2.10 kl=0.0061 | sim=3% update=58%
+round  290 decisions= 14.25M fps= 54439 speed=251.5 km/h episode= 2721 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0076 | sim=3% update=58%
+round  291 decisions= 14.30M fps= 54205 speed=255.6 km/h episode= 3424 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0077 | sim=2% update=58%
+round  292 decisions= 14.35M fps= 52904 speed=251.6 km/h episode= 2871 m fell=0.00 stalled=0.03 entropy=2.11 kl=0.0067 | sim=2% update=56%
+round  293 decisions= 14.40M fps= 54338 speed=259.5 km/h episode= 3829 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0071 | sim=3% update=58%
+round  294 decisions= 14.45M fps= 54336 speed=256.4 km/h episode= 3265 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0075 | sim=2% update=58%
+round  295 decisions= 14.50M fps= 54215 speed=253.4 km/h episode= 2994 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0060 | sim=2% update=58%
+round  296 decisions= 14.55M fps= 54214 speed=252.4 km/h episode= 2977 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0071 | sim=3% update=58%
+round  297 decisions= 14.60M fps= 52108 speed=259.1 km/h episode= 3974 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0079 | sim=3% update=60%
+round  298 decisions= 14.65M fps= 54912 speed=257.6 km/h episode= 3780 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0079 | sim=3% update=58%
+round  299 decisions= 14.70M fps= 54217 speed=257.7 km/h episode= 3657 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0071 | sim=3% update=58%
+EVAL round=300 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-300.ksv (97.968 s)
+RESULT ghost outcome: finished
+round  300 decisions= 14.75M fps= 54524 speed=252.3 km/h episode= 3031 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0077 | sim=3% update=58%
+RACE round=300 hours=0.08 finished 97.97 s (7422 m) boosters=29 mini_boosts=10 exceeds=13 drifting=64% collisions=1 end_nitro=2 end_gauge=0.075 last_charge_remaining_m=91.483 last_use_remaining_m=165.927 final_500_s=6.864 boost_pct=85.4 dual_pct=57.9 wall_kmh=39 slow_s=0.00 path_ratio=0.9667 start_s=3.74 start_boost=1 drifts=72 drift_s=0.873 full_s=37.44 cut_s=5.36 top_kmh=304 avg_kmh=263.6 | best=97.27999877929688
+round  301 decisions= 14.79M fps= 52472 speed=259.6 km/h episode= 4001 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0071 | sim=2% update=56%
+round  302 decisions= 14.84M fps= 54457 speed=258.1 km/h episode= 3736 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0068 | sim=3% update=58%
+round  303 decisions= 14.89M fps= 54466 speed=257.0 km/h episode= 3438 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0072 | sim=3% update=58%
+round  304 decisions= 14.94M fps= 52032 speed=252.1 km/h episode= 2937 m fell=0.00 stalled=0.03 entropy=2.11 kl=0.0075 | sim=2% update=57%
+round  305 decisions= 14.99M fps= 53198 speed=254.8 km/h episode= 3174 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0072 | sim=2% update=57%
+round  306 decisions= 15.04M fps= 51967 speed=257.5 km/h episode= 3916 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0077 | sim=2% update=60%
+round  307 decisions= 15.09M fps= 55097 speed=253.9 km/h episode= 3083 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0076 | sim=3% update=57%
+round  308 decisions= 15.14M fps= 54420 speed=256.3 km/h episode= 3559 m fell=0.00 stalled=0.03 entropy=2.12 kl=0.0068 | sim=3% update=58%
+round  309 decisions= 15.19M fps= 54791 speed=256.8 km/h episode= 3502 m fell=0.00 stalled=0.04 entropy=2.12 kl=0.0072 | sim=3% update=58%
+round  310 decisions= 15.24M fps= 54614 speed=256.2 km/h episode= 3298 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0071 | sim=3% update=58%
+round  311 decisions= 15.29M fps= 54580 speed=258.0 km/h episode= 3634 m fell=0.00 stalled=0.00 entropy=2.09 kl=0.0074 | sim=3% update=58%
+round  312 decisions= 15.34M fps= 52673 speed=250.6 km/h episode= 2685 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0077 | sim=2% update=56%
+round  313 decisions= 15.38M fps= 53929 speed=254.0 km/h episode= 3294 m fell=0.03 stalled=0.00 entropy=2.11 kl=0.0052 | sim=2% update=58%
+round  314 decisions= 15.43M fps= 54075 speed=251.9 km/h episode= 2799 m fell=0.00 stalled=0.03 entropy=2.11 kl=0.0064 | sim=2% update=58%
+round  315 decisions= 15.48M fps= 54113 speed=255.1 km/h episode= 3374 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0076 | sim=2% update=58%
+round  316 decisions= 15.53M fps= 54626 speed=255.6 km/h episode= 3214 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0069 | sim=2% update=58%
+round  317 decisions= 15.58M fps= 52126 speed=253.8 km/h episode= 3150 m fell=0.00 stalled=0.05 entropy=2.09 kl=0.0069 | sim=2% update=60%
+round  318 decisions= 15.63M fps= 54782 speed=255.6 km/h episode= 3310 m fell=0.00 stalled=0.03 entropy=2.11 kl=0.0077 | sim=3% update=57%
+round  319 decisions= 15.68M fps= 54123 speed=257.3 km/h episode= 3319 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0075 | sim=3% update=58%
+EVAL round=320 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-320.ksv (101.344 s)
+RESULT ghost outcome: finished
+round  320 decisions= 15.73M fps= 54190 speed=250.0 km/h episode= 2686 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0072 | sim=3% update=58%
+RACE round=320 hours=0.09 finished 101.34 s (7422 m) boosters=32 mini_boosts=13 exceeds=15 drifting=66% collisions=20 end_nitro=2 end_gauge=0.114 last_charge_remaining_m=93.716 last_use_remaining_m=178.430 final_500_s=6.944 boost_pct=84.0 dual_pct=52.4 wall_kmh=577 slow_s=3.78 path_ratio=0.9673 start_s=3.74 start_boost=1 drifts=80 drift_s=0.830 full_s=30.05 cut_s=6.94 top_kmh=305 avg_kmh=255.0 | best=97.27999877929688
+round  321 decisions= 15.78M fps= 52765 speed=254.3 km/h episode= 3179 m fell=0.00 stalled=0.03 entropy=2.12 kl=0.0052 | sim=3% update=56%
+round  322 decisions= 15.83M fps= 54480 speed=256.5 km/h episode= 3174 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0071 | sim=3% update=57%
+round  323 decisions= 15.88M fps= 54345 speed=251.0 km/h episode= 2503 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0072 | sim=3% update=58%
+round  324 decisions= 15.93M fps= 54494 speed=253.6 km/h episode= 3055 m fell=0.00 stalled=0.03 entropy=2.12 kl=0.0066 | sim=3% update=58%
+round  325 decisions= 15.97M fps= 54651 speed=256.3 km/h episode= 3315 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0081 | sim=3% update=58%
+round  326 decisions= 16.02M fps= 52655 speed=255.4 km/h episode= 3302 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0076 | sim=2% update=59%
+round  327 decisions= 16.07M fps= 54574 speed=258.0 km/h episode= 3586 m fell=0.00 stalled=0.00 entropy=2.13 kl=0.0070 | sim=3% update=58%
+round  328 decisions= 16.12M fps= 54214 speed=252.4 km/h episode= 2879 m fell=0.00 stalled=0.06 entropy=2.12 kl=0.0062 | sim=3% update=58%
+round  329 decisions= 16.17M fps= 54781 speed=256.0 km/h episode= 3233 m fell=0.00 stalled=0.03 entropy=2.12 kl=0.0049 | sim=3% update=58%
+round  330 decisions= 16.22M fps= 54656 speed=258.4 km/h episode= 3574 m fell=0.00 stalled=0.03 entropy=2.11 kl=0.0063 | sim=3% update=58%
+round  331 decisions= 16.27M fps= 51047 speed=257.2 km/h episode= 3379 m fell=0.00 stalled=0.00 entropy=2.14 kl=0.0068 | sim=2% update=60%
+round  332 decisions= 16.32M fps= 48562 speed=251.9 km/h episode= 3041 m fell=0.00 stalled=0.07 entropy=2.14 kl=0.0067 | sim=2% update=56%
+round  333 decisions= 16.37M fps= 51093 speed=254.9 km/h episode= 3083 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0072 | sim=2% update=59%
+round  334 decisions= 16.42M fps= 49720 speed=258.0 km/h episode= 3835 m fell=0.00 stalled=0.03 entropy=2.13 kl=0.0070 | sim=2% update=57%
+round  335 decisions= 16.47M fps= 52522 speed=253.6 km/h episode= 2903 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0066 | sim=3% update=58%
+round  336 decisions= 16.52M fps= 50585 speed=256.9 km/h episode= 3424 m fell=0.00 stalled=0.03 entropy=2.11 kl=0.0068 | sim=2% update=57%
+round  337 decisions= 16.56M fps= 48310 speed=251.7 km/h episode= 2987 m fell=0.00 stalled=0.03 entropy=2.13 kl=0.0068 | sim=2% update=55%
+round  338 decisions= 16.61M fps= 54185 speed=251.3 km/h episode= 2804 m fell=0.03 stalled=0.03 entropy=2.11 kl=0.0059 | sim=3% update=58%
+round  339 decisions= 16.66M fps= 52360 speed=254.2 km/h episode= 3207 m fell=0.00 stalled=0.00 entropy=2.13 kl=0.0074 | sim=3% update=58%
+EVAL round=340 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-340.ksv (99.472 s)
+RESULT ghost outcome: finished
+round  340 decisions= 16.71M fps= 51997 speed=254.8 km/h episode= 2982 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0068 | sim=3% update=57%
+RACE round=340 hours=0.09 finished 99.47 s (7422 m) boosters=30 mini_boosts=10 exceeds=14 drifting=64% collisions=4 end_nitro=2 end_gauge=0.791 last_charge_remaining_m=0.621 last_use_remaining_m=254.668 final_500_s=7.344 boost_pct=86.5 dual_pct=58.3 wall_kmh=264 slow_s=1.34 path_ratio=0.9669 start_s=3.74 start_boost=1 drifts=75 drift_s=0.843 full_s=39.39 cut_s=3.70 top_kmh=300 avg_kmh=259.7 | best=97.27999877929688
+round  341 decisions= 16.76M fps= 49467 speed=255.6 km/h episode= 3348 m fell=0.00 stalled=0.03 entropy=2.11 kl=0.0073 | sim=2% update=58%
+round  342 decisions= 16.81M fps= 54336 speed=254.5 km/h episode= 3501 m fell=0.00 stalled=0.03 entropy=2.12 kl=0.0074 | sim=2% update=57%
+round  343 decisions= 16.86M fps= 54071 speed=259.4 km/h episode= 4031 m fell=0.00 stalled=0.03 entropy=2.13 kl=0.0064 | sim=3% update=58%
+round  344 decisions= 16.91M fps= 54456 speed=254.8 km/h episode= 3203 m fell=0.00 stalled=0.02 entropy=2.12 kl=0.0064 | sim=3% update=58%
+round  345 decisions= 16.96M fps= 53428 speed=252.8 km/h episode= 2889 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0077 | sim=2% update=58%
+round  346 decisions= 17.01M fps= 49496 speed=249.2 km/h episode= 2589 m fell=0.00 stalled=0.02 entropy=2.11 kl=0.0070 | sim=2% update=56%
+round  347 decisions= 17.06M fps= 51264 speed=254.6 km/h episode= 3398 m fell=0.00 stalled=0.03 entropy=2.11 kl=0.0075 | sim=2% update=56%
+round  348 decisions= 17.10M fps= 53195 speed=247.1 km/h episode= 2456 m fell=0.00 stalled=0.03 entropy=2.11 kl=0.0065 | sim=2% update=57%
+round  349 decisions= 17.15M fps= 45123 speed=245.2 km/h episode= 2258 m fell=0.00 stalled=0.02 entropy=2.11 kl=0.0063 | sim=2% update=53%
+round  350 decisions= 17.20M fps= 51557 speed=254.2 km/h episode= 3106 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0073 | sim=2% update=60%
+round  351 decisions= 17.25M fps= 51433 speed=253.9 km/h episode= 2544 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0075 | sim=2% update=57%
+round  352 decisions= 17.30M fps= 51891 speed=255.4 km/h episode= 3091 m fell=0.00 stalled=0.03 entropy=2.12 kl=0.0074 | sim=2% update=56%
+round  353 decisions= 17.35M fps= 52541 speed=250.3 km/h episode= 2919 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0074 | sim=2% update=57%
+round  354 decisions= 17.40M fps= 53468 speed=257.1 km/h episode= 3570 m fell=0.00 stalled=0.00 entropy=2.13 kl=0.0082 | sim=3% update=57%
+round  355 decisions= 17.45M fps= 54572 speed=253.3 km/h episode= 3141 m fell=0.00 stalled=0.00 entropy=2.10 kl=0.0075 | sim=3% update=58%
+round  356 decisions= 17.50M fps= 52579 speed=259.6 km/h episode= 3960 m fell=0.00 stalled=0.00 entropy=2.11 kl=0.0078 | sim=3% update=56%
+round  357 decisions= 17.55M fps= 54122 speed=253.9 km/h episode= 3066 m fell=0.00 stalled=0.03 entropy=2.12 kl=0.0060 | sim=3% update=58%
+round  358 decisions= 17.60M fps= 53877 speed=248.7 km/h episode= 2626 m fell=0.00 stalled=0.03 entropy=2.12 kl=0.0065 | sim=2% update=58%
+round  359 decisions= 17.65M fps= 53428 speed=253.1 km/h episode= 2877 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0076 | sim=3% update=58%
+EVAL round=360 starting
+RESULT shortcutEntries=none
+RESULT ghost saved: PROJECT_ROOT/KartSim/kart-train/webclone/farm/local-worker/pack/runs/village_R01-x-k1636-EXP003CPP03/records/.pending-360.ksv (98.208 s)
+RESULT ghost outcome: finished
+round  360 decisions= 17.69M fps= 52738 speed=253.7 km/h episode= 2849 m fell=0.00 stalled=0.00 entropy=2.12 kl=0.0080 | sim=2% update=58%
+RACE round=360 hours=0.10 finished 98.21 s (7421 m) boosters=29 mini_boosts=7 exceeds=13 drifting=67% collisions=2 end_nitro=2 end_gauge=0.125 last_charge_remaining_m=89.413 last_use_remaining_m=219.251 final_500_s=6.752 boost_pct=87.7 dual_pct=60.2 wall_kmh=97 slow_s=0.00 path_ratio=0.9673 start_s=3.74 start_boost=1 drifts=76 drift_s=0.864 full_s=21.57 cut_s=3.41 top_kmh=308 avg_kmh=263.1 | best=97.27999877929688
+RESULT stopped after 17694720 decisions, 360 rounds, best race 97.27999877929688 s
+RESULT shortcutEntries=none
+RESULT weakSections=35:0.11,36:0.08,38:0.04,59:0.04,43:0.03 weakStarts=0
+RESULT shortcutEntries=none
+RESULT weakSections=35:0.10,36:0.08,43:0.05,40:0.04,52:0.04 weakStarts=0
+RESULT shortcutEntries=none
+RESULT weakSections=35:0.09,52:0.05,59:0.05,34:0.04,31:0.04 weakStarts=0
+RESULT shortcutEntries=none
+RESULT weakSections=35:0.10,43:0.04,44:0.04,34:0.03,57:0.03 weakStarts=0
+RESULT shortcutEntries=none
+RESULT weakSections=36:0.06,21:0.05,35:0.05,29:0.04,32:0.03 weakStarts=0
+RESULT shortcutEntries=none
+RESULT weakSections=43:0.07,52:0.06,35:0.05,59:0.04,21:0.04 weakStarts=0
+RESULT shortcutEntries=none
+RESULT weakSections=35:0.10,36:0.10,57:0.05,55:0.05,40:0.03 weakStarts=0
+RESULT shortcutEntries=none
+RESULT weakSections=10:0.05,35:0.05,52:0.04,39:0.04,55:0.03 weakStarts=0
+RESULT shortcutEntries=none

@@ -1,0 +1,15 @@
+village_R01: IDENTICAL: 16000 ticks, 8000 decisions, 26 resets, every value bit for bit [triangles=2997 roadSurfaces=none railDescriptors=0 routeSurfaces=none]
+    ticks 16000, top speed 359 km/h, rescues (max per race) 1
+    episode ends: stuck 3, noProgress 19
+      physicsState: 0x15540, 1x70, 2x390
+      motionMode: 0x16000
+      dualBoosterState: 0x15540, 1x460
+      dualBoosterMode: 0x16000
+      animationSlot: 0x12991, 1x1074, 2x654, 3x1281
+      env.done: 0x16000
+      state.nitro: 0x16000
+      route.lap: 0x8, 1x9338, 2x6654
+      pressState: 0x16000
+      eventScaleMode: 0x16000
+      ticks with flag set: activeDrift 285, triggerPhase 1531, oneSubstepDrift 560, driftGaugeWindow 3371, instantAccelerationActive 227, chargerActive 0, mrContact 0, hwContact 0, collisionMotionHit 1243, strongLateralCollision 12562, tachometerIncGauge 868, forwardOneShot 0, freeOrientationLatch 0, dualActiveSpeedLocked 0, delayedDriftRequest 0, driftTailLatch 6167, grounded 15885, automaticResetRequest 0, railResetRequest 0, raceMotionLocked 0
+SUMMARY identical=1 different=0 skipped=0 work=TEMP_DIR

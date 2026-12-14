@@ -1,0 +1,32 @@
+{
+  "experiment": "EXP-003B",
+  "seed": 165003,
+  "source": "macOS Activity Monitor",
+  "sampling": "three manual snapshots per engine",
+  "workers": 8,
+  "environments_per_worker": 24,
+  "js": {
+    "progress_pct": [10, 30, 86],
+    "system_cpu_pct": [73.80, 50.47, 69.99],
+    "worker_cpu_pct": [348.6, 343.4, 324.2],
+    "memory_gb": [13.85, 13.60, 13.80],
+    "compressed_gb": [5.11, 5.35, 5.41],
+    "swap_gb": [1.80, 1.80, 1.79],
+    "worker_memory_mb_range": [320, 400]
+  },
+  "native": {
+    "progress_pct": [10, 32, 87],
+    "system_cpu_pct": [28.22, 24.55, 39.67],
+    "worker_cpu_pct": [152.6, 160.6, 146.5],
+    "memory_gb": [12.88, 12.90, 13.01],
+    "compressed_gb": [3.70, 3.60, 3.58],
+    "swap_gb": [1.79, 1.79, 1.79],
+    "worker_memory_mb_range": [4.6, 6.5]
+  },
+  "limitations": [
+    "Only the first paired training runs were sampled.",
+    "Samples are not continuous or time-weighted measurements.",
+    "System metrics include other running applications.",
+    "Per-worker memory ranges are approximate observations."
+  ]
+}
