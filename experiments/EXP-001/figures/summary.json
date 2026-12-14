@@ -1,0 +1,74 @@
+{
+  "stages": [
+    {
+      "stage": "village_R01-s1",
+      "rounds": 705,
+      "decisions": 34652160,
+      "minutes": 24.0,
+      "evaluations": 35,
+      "finished": 33,
+      "completion_rate": 0.9428571428571428,
+      "best_s": 116.08000183105469,
+      "mean_s": 124.87545454545455,
+      "median_s": 121.42,
+      "sample_sd_s": 8.326319749335946,
+      "recent10_mean_s": 117.625,
+      "decisions_per_s": 24064.0,
+      "max_logged_kl": 0.0068,
+      "failures": [
+        {
+          "round": 40,
+          "outcome": "noProgress"
+        },
+        {
+          "round": 260,
+          "outcome": "noProgress"
+        }
+      ]
+    },
+    {
+      "stage": "village_R01-x-c2",
+      "rounds": 612,
+      "decisions": 30081024,
+      "minutes": 18.0,
+      "evaluations": 30,
+      "finished": 30,
+      "completion_rate": 1.0,
+      "best_s": 105.88800048828125,
+      "mean_s": 110.459,
+      "median_s": 109.89500000000001,
+      "sample_sd_s": 2.7583970232602546,
+      "recent10_mean_s": 108.772,
+      "decisions_per_s": 27852.8,
+      "max_logged_kl": 0.0083,
+      "failures": []
+    },
+    {
+      "stage": "village_R01-x-c3",
+      "rounds": 632,
+      "decisions": 31064064,
+      "minutes": 18.0,
+      "evaluations": 31,
+      "finished": 31,
+      "completion_rate": 1.0,
+      "best_s": 104.49600219726562,
+      "mean_s": 106.6083870967742,
+      "median_s": 105.41,
+      "sample_sd_s": 2.312967929989798,
+      "recent10_mean_s": 105.502,
+      "decisions_per_s": 28763.022222222222,
+      "max_logged_kl": 0.0053,
+      "failures": []
+    }
+  ],
+  "total": {
+    "rounds": 1949,
+    "decisions": 95797248,
+    "minutes": 60.0,
+    "evaluations": 96,
+    "finished": 94,
+    "completion_rate": 0.9791666666666666,
+    "decisions_per_s": 26610.346666666668,
+    "simulated_hours": 851.5310933333334
+  }
+}
