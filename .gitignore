@@ -1,0 +1,36 @@
+# Upstream KartSim repository and game resources
+/KartSim/
+
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node.js
+node_modules/
+
+# macOS
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Training outputs
+*.pt
+*.pth
+*.onnx
+*.ksv
+
+# Temporary files and caches
+.cache/
+*.tmp
+*.log
