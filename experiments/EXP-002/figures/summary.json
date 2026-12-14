@@ -1,0 +1,70 @@
+{
+  "stages": [
+    {
+      "stage": "transfer-smoke",
+      "rounds": 101,
+      "decisions": 4964352,
+      "minutes": 3.0,
+      "evaluations": 5,
+      "finished": 4,
+      "completion_rate": 0.8,
+      "best_s": 109.88800048828125,
+      "mean_s": 113.715,
+      "median_s": 114.535,
+      "sample_sd_s": 2.74309435978179,
+      "recent10_mean_s": 113.715,
+      "decisions_per_s": 27579.733333333334,
+      "max_logged_kl": 0.0107,
+      "failures": [
+        {
+          "round": 20,
+          "outcome": "noProgress"
+        }
+      ]
+    },
+    {
+      "stage": "transfer-speed",
+      "rounds": 2224,
+      "decisions": 109314048,
+      "minutes": 60.0,
+      "evaluations": 111,
+      "finished": 111,
+      "completion_rate": 1.0,
+      "best_s": 97.13600158691406,
+      "mean_s": 99.18288288288288,
+      "median_s": 98.78,
+      "sample_sd_s": 1.628736480380581,
+      "recent10_mean_s": 98.128,
+      "decisions_per_s": 30365.013333333332,
+      "max_logged_kl": 0.0057,
+      "failures": []
+    },
+    {
+      "stage": "web-integration",
+      "rounds": 104,
+      "decisions": 5111808,
+      "minutes": 3.0,
+      "evaluations": 5,
+      "finished": 5,
+      "completion_rate": 1.0,
+      "best_s": 97.64800262451172,
+      "mean_s": 99.542,
+      "median_s": 99.44,
+      "sample_sd_s": 1.3993462759445903,
+      "recent10_mean_s": 99.542,
+      "decisions_per_s": 28398.933333333334,
+      "max_logged_kl": 0.0059,
+      "failures": []
+    }
+  ],
+  "total": {
+    "rounds": 2429,
+    "decisions": 119390208,
+    "minutes": 66.0,
+    "evaluations": 121,
+    "finished": 120,
+    "completion_rate": 0.9917355371900827,
+    "decisions_per_s": 30149.042424242423,
+    "simulated_hours": 1061.2462933333334
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "round": 60,
+  "steps": 2949120,
+  "hours": 0.028,
+  "seconds": 99.44000244140625,
+  "progress": 7421.42236328125,
+  "outcome": "finished",
+  "driver": "boosters=30 mini_boosts=10 exceeds=14 drifting=64% collisions=4 end_nitro=1 end_gauge=0.312 last_charge_remaining_m=0.613 last_use_remaining_m=37.860 final_500_s=7.536 boost_pct=85.3 dual_pct=57.3 wall_kmh=433 slow_s=2.05 path_ratio=0.9651 start_s=3.74 start_boost=1 drifts=75 drift_s=0.845 full_s=35.74 cut_s=5.85 top_kmh=304 avg_kmh=259.3",
+  "track": "village_R01-track.1s",
+  "kart": 1636,
+  "repeat": 2,
+  "rules": 5,
+  "race": "个人 · 国服 · 标准",
+  "model": "best.pt",
+  "created": "2026-12-15 01:02:21"
+}
