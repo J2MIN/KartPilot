@@ -1,10 +1,10 @@
 # Changelog
 
-## Transfer learning milestone — 2026-12-15 (v0.3.0 candidate)
+## v0.3.0 — 2026-12-15
 - EXP-002: 66 min, 119,390,208 decisions, 120/121 training evaluations finished; best 97.136 s.
 - Verified MPS training, cross-vehicle policy initialization, CLI-to-web import and game deployment.
 - Deployed separate 97.648 s model; 0/250,264 observation and 0/3,052 action mismatches in deployment comparison.
-- Added transfer learning, deployment and experiment documentation. Local CSV/figures publication and v0.3.0 tag pending.
+- Added transfer learning, deployment and experiment documentation. Published all 29 experiment data, configuration, figure and record-metadata files; remote data verified.
 - Scratch control, repeated fixed-policy evaluation and JS/native benchmarking pending.
 
 ## v0.2.0 — 2026-12-14
