@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+- Rewrote the README around results and stated which parts come from upstream KartSim.
+
+## v0.4.0 — 2026-12-15
+- EXP-003 completed: JS and C++ native engines compared over 3 seeds each, 36 configured training minutes in total.
+- Mean training throughput 32,543.54 → 51,428.53 decisions/s (+58.03%); decisions collected +51.78%.
+- Physics parity 4/4 passed over 136,000 ticks; training metrics matched in all 674 common rounds.
+- Added benchmark and resource analysis scripts, raw data, logs and figures.
+- Scratch control and repeated fixed-policy evaluation still pending.
+
 ## v0.3.0 — 2026-12-15
 - EXP-002: 66 min, 119,390,208 decisions, 120/121 training evaluations finished; best 97.136 s.
 - Verified MPS training, cross-vehicle policy initialization, CLI-to-web import and game deployment.
